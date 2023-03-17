@@ -26,17 +26,20 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Class Diagram 
 ![Class Diagram](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UML.png)
 ## Testing
-
-### Console Screen Shot
-## Original students
-
+### Original students
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/Output%20Marks.png)
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/Output%20Stats.png)
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/Output%20Grade%20Profile.png)
+### Additional students
+Using the second option, 5 randomised extra students with randomised marks have been added.
+In the first case where they are simply printed onto the console, they have been added alongside their own index value, grade, and classification.
+![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt3/Output%20and%20extra%20students.png)
 
-##Added Students
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+In this case, as a result of adding grades lower than the original mean, the mean value has adjusted accordingly. Another change is also seen in the lowest mark value. Previously held by Léonce Isaev at 13 marks, the new student added, Bridget Numitor, with a mark of 10 has been found by the program to be the new lowest mark.
+![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt4/Output%20with%20extra%20students.png)
 
+Because more data has been added to the table, the ratio of grades awarded to each student has changed.
+![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt5/Output%20after%20extra%20students.png)
 ### Results of Unit Testing
 Option 1
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt1/Updating%20marks.png)
