@@ -27,8 +27,11 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Class Diagram](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UML.png)
 ## Testing
 ### Original students
+Student data already exists in the table.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/Output%20Marks.png)
+The mean, lowest, and highest marks are calculated using the table data.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/Output%20Stats.png)
+The percentages of grades achieved are also calculated using the table data.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/Output%20Grade%20Profile.png)
 ### Additional students
 Using the second option, 5 randomised extra students with randomised marks have been added.
