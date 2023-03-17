@@ -19,7 +19,13 @@ The first version of this application will allow a tutor to enter a single mark 
 | 50-59 | C | Lower Second Class |
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
-
+### Application features
+1. Update Marks
+2. Add Student
+3. Output Marks
+4. Output Stats
+5. Output Grade Profile
+6. Exit
 ## Design
 ### Flow Diagram
 ![Flow chart](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/Flowchart.png)
