@@ -45,24 +45,34 @@ Because more data has been added to the table, the ratio of grades awarded to ea
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt5/Output%20after%20extra%20students.png)
 ### Results of Unit Testing
 ### Option 1
+This is the expected way of inputting prompted values in the console. The third indexed student has their marks changed from 43 to 65. As a result, their grade also goes up from D to a B and their classification increases from a Third class to an Upper Second Class.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt1/Standard.png)
+If an index that doesn't exist in the list is chosen, the user is given an invalid input message and brought back to the main menu.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt1/Invalid%20num.png)
+If text is used instead of integer values, the program cannot convert the input into an integer. This stops it from being able to continue.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt1/Invalid%20datatype.png)
 ### Option 2
+The user is expected to simply input a first and second name as well as an integer value between 0 and 100 for the mark.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt2/Standard.png)
+Any characters used for the names will be accepted as a string. Therefore, names do not filter any input.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt2/Weird%20name.png)
+Using anything other than numbers for the mark doesn't allow the input to be converted into an integer. As a result, the console closes.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt2/Wrong%20mark.png)
 ### Option 3
+The third option will simply display all the students in the list alongside their details.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt3/Output%20Marks.png)
 ### Option 4
+Displays the mean, lowest and highest marks in the current list of students. It updates when any marks are changed or students are added.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt4/Output%20stats.png)
 ### Option 5
+Displays the percentage of the whole list of students who achieved each grade.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt5/Output%20grade%20profile.png)
 ### Option 6
+Exits from the program.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt6/Exit.png)
 ## Evaluation
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limi
+1. Improvement - Option to retry if a datatype input by the user doesn't match the expected datatype or cannot be converted to the necessary datatype for the program.
+2. Extension - Use google charts to represent the grade profiles in a more appealing way.
+3. limitation - Inability to remove students from the list.
+4. Extension - Web app version instead of solely using the console.
+5. Improvement - Multiple lists of students for different classes or groups.
