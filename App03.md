@@ -41,20 +41,23 @@ In this case, as a result of adding grades lower than the original mean, the mea
 Because more data has been added to the table, the ratio of grades awarded to each student has changed.
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt5/Output%20after%20extra%20students.png)
 ### Results of Unit Testing
-Option 1
-![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt1/Updating%20marks.png)
-Option 2
-![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt2/Adding%20Student.png)
-Option 3
+### Option 1
+![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt1/Standard.png)
+![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt1/Invalid%20num.png)
+![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt1/Invalid%20datatype.png)
+### Option 2
+![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt2/Standard.png)
+![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt2/Weird%20name.png)
+![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt2/Wrong%20mark.png)
+### Option 3
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt3/Output%20Marks.png)
-Option 4
+### Option 4
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt4/Output%20stats.png)
-Option 5
+### Option 5
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt5/Output%20grade%20profile.png)
-Option 6
+### Option 6
 ![](https://github.com/DerikOmond/CO453-Derick-2023-APP3/blob/main/Images/UnitTest/Opt6/Exit.png)
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
